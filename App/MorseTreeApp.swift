@@ -82,6 +82,10 @@ private struct KeyboardSetupView: View {
                             Section("Preferences") {
                                 Text("The app and keyboard share your haptics preference through the Keychain on this device.")
                             }
+                            Section {
+                                Link("Privacy Policy", destination: URL(string: "https://github.com/tvr-works/morse-code-keyboard/blob/main/PRIVACY.md")!)
+                                Link("Support", destination: URL(string: "https://github.com/tvr-works/morse-code-keyboard/blob/main/SUPPORT.md")!)
+                            }
                         }
                         .navigationTitle("Privacy")
                     }

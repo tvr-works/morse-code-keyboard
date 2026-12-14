@@ -7,9 +7,11 @@ Morse Code is a custom iOS keyboard. The tree starts at the diamond between **T*
 - Backspace removes a pending Morse symbol first. Space and Return insert the pending letter before adding whitespace. Shift capitalizes the next letter.
 - Hold Space and drag left or right to move the cursor.
 
-The prototype covers A–Z and works offline. It uses a full-width tree with the controls beneath it on narrow screens, and places the controls beside the tree in wider keyboard windows.
+The keyboard covers A–Z and works offline. It uses a full-width tree with the controls beneath it on narrow screens, and places the controls beside the tree in wider keyboard windows.
 
 The Morse key registers a dash at 200 ms and inserts a letter after 600 ms without another press. Use Space between words.
+
+[Setup and support](SUPPORT.md) · [Privacy policy](PRIVACY.md)
 
 ## Build and try it
 
@@ -19,4 +21,4 @@ To use the extension in other apps, go to **Settings → General → Keyboard �
 
 iOS uses its own keyboard for secure text fields and certain phone-number fields. Apps can also opt out of third-party keyboards.
 
-The Xcode project is included. If you change the target configuration in `project.yml`, run `xcodegen generate` to update it.
+Use **Product → Test** in the MorseTree scheme to run the input and timing tests on an iOS simulator. The Xcode project is included. If you change the target configuration in `project.yml`, run `xcodegen generate` to update it.
