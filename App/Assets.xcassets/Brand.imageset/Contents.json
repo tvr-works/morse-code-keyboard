@@ -1,0 +1,11 @@
+{
+  "images": [
+    { "filename": "Brand.png", "idiom": "universal" },
+    {
+      "filename": "BrandDark.png",
+      "idiom": "universal",
+      "appearances": [{ "appearance": "luminosity", "value": "dark" }]
+    }
+  ],
+  "info": { "author": "xcode", "version": 1 }
+}
