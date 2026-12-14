@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		29BA2DAB28A6941A0B2EA00E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3A3B2E3A81AEE3CAA4C1FF17 /* PrivacyInfo.xcprivacy */; };
 		2C35CE6786103A07E247F467 /* KeyboardPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = D52A2754E4D346B360018410 /* KeyboardPreferences.swift */; };
 		3C0B5ADDAC2D0AED324CE043 /* MorseTreeBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06FAD1FDF0997D2B63DED382 /* MorseTreeBoard.swift */; };
 		42F564F61478EAC664586B85 /* MorseInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38AFB82570235DAF27F89D4B /* MorseInput.swift */; };
@@ -52,6 +53,7 @@
 		0B9E872DC02DBAA010810E1D /* SpaceKeySurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpaceKeySurface.swift; sourceTree = "<group>"; };
 		2B7D31B194A80D8909ED3E5B /* KeyboardSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardSession.swift; sourceTree = "<group>"; };
 		38AFB82570235DAF27F89D4B /* MorseInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseInput.swift; sourceTree = "<group>"; };
+		3A3B2E3A81AEE3CAA4C1FF17 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		43C798E03A9BB1A79FDC6AC8 /* MorseKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseKeyboard.swift; sourceTree = "<group>"; };
 		669905DF1299FB2B1687D207 /* MorseCode.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = MorseCode.icon; sourceTree = "<group>"; };
 		6A5CBCFD3D3A7322BB4199BA /* MorseTreeKeyboard.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MorseTreeKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -112,6 +114,7 @@
 				9B1821C62AD65B5C9A1A09B2 /* DeleteKeySurface.swift */,
 				B8742AF09F52D04F54F5D26E /* KeyboardViewController.swift */,
 				DC2E12E8F39FC9C6427B1EEC /* MorseKeySurface.swift */,
+				3A3B2E3A81AEE3CAA4C1FF17 /* PrivacyInfo.xcprivacy */,
 				0B9E872DC02DBAA010810E1D /* SpaceKeySurface.swift */,
 			);
 			path = Keyboard;
@@ -125,6 +128,7 @@
 			buildConfigurationList = B8E4FBDD4D33F9821D9256C6 /* Build configuration list for PBXNativeTarget "MorseTreeKeyboard" */;
 			buildPhases = (
 				572753B6358F350F33DD373C /* Sources */,
+				11981BBBD98556FE031BC5D8 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -195,6 +199,14 @@
 			files = (
 				BCF5A3E0418935A64631CF86 /* Assets.xcassets in Resources */,
 				8C80535D444EEAC389C94121 /* MorseCode.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		11981BBBD98556FE031BC5D8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29BA2DAB28A6941A0B2EA00E /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
