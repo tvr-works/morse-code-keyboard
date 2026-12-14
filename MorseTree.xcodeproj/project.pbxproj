@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2671E886F603FD1386F33925 /* KeyboardSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7D31B194A80D8909ED3E5B /* KeyboardSession.swift */; };
 		29BA2DAB28A6941A0B2EA00E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3A3B2E3A81AEE3CAA4C1FF17 /* PrivacyInfo.xcprivacy */; };
 		2C35CE6786103A07E247F467 /* KeyboardPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = D52A2754E4D346B360018410 /* KeyboardPreferences.swift */; };
 		3C0B5ADDAC2D0AED324CE043 /* MorseTreeBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06FAD1FDF0997D2B63DED382 /* MorseTreeBoard.swift */; };
@@ -17,9 +18,11 @@
 		9313A9FA47BF12AF4F9CC61D /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8742AF09F52D04F54F5D26E /* KeyboardViewController.swift */; };
 		99FE094ED118A46058C25AAB /* DeleteKeySurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B1821C62AD65B5C9A1A09B2 /* DeleteKeySurface.swift */; };
 		A3C866133D0B9329881F6FED /* MorseKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43C798E03A9BB1A79FDC6AC8 /* MorseKeyboard.swift */; };
+		ACBE365737A1AC183A6996AC /* MorseInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38AFB82570235DAF27F89D4B /* MorseInput.swift */; };
 		BAB515E0EA4FDC00C834FA38 /* MorseKeySurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC2E12E8F39FC9C6427B1EEC /* MorseKeySurface.swift */; };
 		BC108BE1488C5357BC418636 /* SpaceKeySurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B9E872DC02DBAA010810E1D /* SpaceKeySurface.swift */; };
 		BCF5A3E0418935A64631CF86 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D4C81A1DACE9189F4B27A54D /* Assets.xcassets */; };
+		C7B55A1B5157487287ECBCE3 /* MorseInputTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BFD1B26730B96AE693BE920 /* MorseInputTests.swift */; };
 		E6E4DFA50F8EC6E04126A974 /* MorseTreeKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6A5CBCFD3D3A7322BB4199BA /* MorseTreeKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		F9C98EED1C5057C532A81631 /* KeyboardSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7D31B194A80D8909ED3E5B /* KeyboardSession.swift */; };
 /* End PBXBuildFile section */
@@ -55,6 +58,7 @@
 		38AFB82570235DAF27F89D4B /* MorseInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseInput.swift; sourceTree = "<group>"; };
 		3A3B2E3A81AEE3CAA4C1FF17 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		43C798E03A9BB1A79FDC6AC8 /* MorseKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseKeyboard.swift; sourceTree = "<group>"; };
+		5BFD1B26730B96AE693BE920 /* MorseInputTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseInputTests.swift; sourceTree = "<group>"; };
 		669905DF1299FB2B1687D207 /* MorseCode.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = MorseCode.icon; sourceTree = "<group>"; };
 		6A5CBCFD3D3A7322BB4199BA /* MorseTreeKeyboard.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MorseTreeKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		8E72BC214851370420264F1E /* MorseTree.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MorseTree.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -64,12 +68,22 @@
 		D4C81A1DACE9189F4B27A54D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D52A2754E4D346B360018410 /* KeyboardPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardPreferences.swift; sourceTree = "<group>"; };
 		DC2E12E8F39FC9C6427B1EEC /* MorseKeySurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseKeySurface.swift; sourceTree = "<group>"; };
+		F0156F02DABAF393EE13CC67 /* MorseInputTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MorseInputTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		1CF4EF78B832D6E43C06F016 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				5BFD1B26730B96AE693BE920 /* MorseInputTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
 		7DAC84D7C8D926CCF0B8A9C5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				F0156F02DABAF393EE13CC67 /* MorseInputTests.xctest */,
 				8E72BC214851370420264F1E /* MorseTree.app */,
 				6A5CBCFD3D3A7322BB4199BA /* MorseTreeKeyboard.appex */,
 			);
@@ -92,6 +106,7 @@
 				82A0531AFAA58B46E1A609B0 /* App */,
 				CC7D382A942684D81B56CCAD /* Keyboard */,
 				BC1121D5FC0011DA9A690E1E /* Shared */,
+				1CF4EF78B832D6E43C06F016 /* Tests */,
 				7DAC84D7C8D926CCF0B8A9C5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -141,6 +156,23 @@
 			productReference = 6A5CBCFD3D3A7322BB4199BA /* MorseTreeKeyboard.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
+		71C84101286AFDC6EDB3D73F /* MorseInputTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33F9618DF290FFDC1482CF92 /* Build configuration list for PBXNativeTarget "MorseInputTests" */;
+			buildPhases = (
+				3738AF6B015B875D7AD88A7E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MorseInputTests;
+			packageProductDependencies = (
+			);
+			productName = MorseInputTests;
+			productReference = F0156F02DABAF393EE13CC67 /* MorseInputTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		E8EAF2758B96825817E0B425 /* MorseTree */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = CCF7F1758690D09CE9262284 /* Build configuration list for PBXNativeTarget "MorseTree" */;
@@ -188,6 +220,7 @@
 			targets = (
 				E8EAF2758B96825817E0B425 /* MorseTree */,
 				03B4D8B4672461867F41A208 /* MorseTreeKeyboard */,
+				71C84101286AFDC6EDB3D73F /* MorseInputTests */,
 			);
 		};
 /* End PBXProject section */
@@ -213,6 +246,16 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		3738AF6B015B875D7AD88A7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2671E886F603FD1386F33925 /* KeyboardSession.swift in Sources */,
+				ACBE365737A1AC183A6996AC /* MorseInput.swift in Sources */,
+				C7B55A1B5157487287ECBCE3 /* MorseInputTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		572753B6358F350F33DD373C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -253,6 +296,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MorseCode.entitlements;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Keyboard/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -300,7 +344,6 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_ENTITLEMENTS = MorseCode.entitlements;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
@@ -334,10 +377,27 @@
 			};
 			name = Debug;
 		};
+		333919964207EB787D6CC58E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.morsetree.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		407B6368013919DF85C80A00 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = MorseCode;
+				CODE_SIGN_ENTITLEMENTS = MorseCode.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Morse Code";
@@ -354,10 +414,27 @@
 			};
 			name = Debug;
 		};
+		6221B853C3E59A1FAB323788 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.morsetree.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		97C3A8F24C946D1F05A57B17 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = MorseCode;
+				CODE_SIGN_ENTITLEMENTS = MorseCode.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Morse Code";
@@ -378,6 +455,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MorseCode.entitlements;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Keyboard/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -425,7 +503,6 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_ENTITLEMENTS = MorseCode.entitlements;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
@@ -455,6 +532,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		33F9618DF290FFDC1482CF92 /* Build configuration list for PBXNativeTarget "MorseInputTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6221B853C3E59A1FAB323788 /* Debug */,
+				333919964207EB787D6CC58E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		405A33CED4C059A2592B843E /* Build configuration list for PBXProject "MorseTree" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
