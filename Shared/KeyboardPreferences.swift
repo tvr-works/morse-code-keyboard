@@ -5,7 +5,7 @@ enum KeyboardPreferences {
     // Both targets use the same default keychain access group. Absence means on.
     private static let disabledFlag: [String: Any] = [
         kSecClass as String: kSecClassGenericPassword,
-        kSecAttrService as String: "com.morsetree.app.preferences",
+        kSecAttrService as String: "works.tvr.morsecode.preferences",
         kSecAttrAccount as String: "hapticsDisabled"
     ]
 

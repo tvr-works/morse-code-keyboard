@@ -4,7 +4,7 @@
 <dict>
     <key>keychain-access-groups</key>
     <array>
-        <string>$(AppIdentifierPrefix)com.morsetree.app.preferences</string>
+        <string>$(AppIdentifierPrefix)works.tvr.morsecode.preferences</string>
     </array>
 </dict>
 </plist>
