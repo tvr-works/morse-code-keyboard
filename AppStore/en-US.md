@@ -1,4 +1,4 @@
-# Morse Code Keyboard
+# Morse Code - Keyboard
 
 ## Subtitle
 
