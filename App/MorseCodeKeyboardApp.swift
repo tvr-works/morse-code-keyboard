@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct MorseTreeApp: App {
+struct MorseCodeKeyboardApp: App {
     var body: some Scene {
         WindowGroup {
             KeyboardSetupView()
@@ -23,7 +23,7 @@ private struct KeyboardSetupView: View {
                         .frame(width: 100, height: 100)
                         .shadow(color: .black.opacity(0.14), radius: 4, y: 3)
                         .accessibilityHidden(true)
-                    Text("Morse Code")
+                    Text("Morse Code Keyboard")
                         .font(.largeTitle.bold())
                         .accessibilityAddTraits(.isHeader)
                     Text("Tap for a dot. Hold for a dash.")
@@ -38,7 +38,7 @@ private struct KeyboardSetupView: View {
                     Button {
                         openURL(URL(string: UIApplication.openSettingsURLString)!) { accepted in
                             if !accepted {
-                                errorMessage = "In Settings, go to General → Keyboard → Keyboards → Add New Keyboard and choose Morse Code."
+                                errorMessage = "In Settings, go to General → Keyboard → Keyboards → Add New Keyboard and choose Morse Code Keyboard."
                             }
                         }
                     } label: {
@@ -52,7 +52,7 @@ private struct KeyboardSetupView: View {
                 } header: {
                     Text("Setup")
                 } footer: {
-                    Text("General → Keyboard → Keyboards → Add New Keyboard → Morse Code.\n\nHold the globe key to switch to Morse Code.")
+                    Text("General → Keyboard → Keyboards → Add New Keyboard → Morse Code Keyboard.\n\nHold the globe key to switch to Morse Code.")
                 }
 
                 Section {
@@ -73,10 +73,10 @@ private struct KeyboardSetupView: View {
                     NavigationLink("Privacy") {
                         Form {
                             Section("Typing") {
-                                Text("Morse Code converts taps and holds into letters on your device. It sends letters to the app you’re using and keeps no typing history.")
+                                Text("The keyboard converts taps and holds into letters on your device. It sends letters to the app you’re using and keeps no typing history.")
                             }
                             Section("Full Access") {
-                                Text("Full Access lets the keyboard use haptics. iOS also permits network access, but Morse Code works offline and sends no data over the internet.")
+                                Text("Full Access lets the keyboard use haptics. iOS also permits network access, but Morse Code Keyboard works offline and sends no data over the internet.")
                                 Text("You can turn off Full Access in Settings and keep typing.")
                             }
                             Section("Preferences") {
@@ -94,7 +94,7 @@ private struct KeyboardSetupView: View {
                 }
             }
             .toolbar(.hidden, for: .navigationBar)
-            .alert("Morse Code", isPresented: Binding(
+            .alert("Morse Code Keyboard", isPresented: Binding(
                 get: { errorMessage != nil },
                 set: { if !$0 { errorMessage = nil } }
             )) {

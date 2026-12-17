@@ -15,10 +15,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "E8EAF2758B96825817E0B425"
-               BuildableName = "MorseTree.app"
-               BlueprintName = "MorseTree"
-               ReferencedContainer = "container:MorseTree.xcodeproj">
+               BlueprintIdentifier = "E420FC8081F74E5D4067F386"
+               BuildableName = "MorseCodeKeyboard.app"
+               BlueprintName = "MorseCodeKeyboard"
+               ReferencedContainer = "container:MorseCodeKeyboard.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -32,10 +32,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "E8EAF2758B96825817E0B425"
-            BuildableName = "MorseTree.app"
-            BlueprintName = "MorseTree"
-            ReferencedContainer = "container:MorseTree.xcodeproj">
+            BlueprintIdentifier = "E420FC8081F74E5D4067F386"
+            BuildableName = "MorseCodeKeyboard.app"
+            BlueprintName = "MorseCodeKeyboard"
+            ReferencedContainer = "container:MorseCodeKeyboard.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -44,10 +44,10 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "71C84101286AFDC6EDB3D73F"
+               BlueprintIdentifier = "650E71DA2A02C35365A78744"
                BuildableName = "MorseInputTests.xctest"
                BlueprintName = "MorseInputTests"
-               ReferencedContainer = "container:MorseTree.xcodeproj">
+               ReferencedContainer = "container:MorseCodeKeyboard.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -68,10 +68,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "E8EAF2758B96825817E0B425"
-            BuildableName = "MorseTree.app"
-            BlueprintName = "MorseTree"
-            ReferencedContainer = "container:MorseTree.xcodeproj">
+            BlueprintIdentifier = "E420FC8081F74E5D4067F386"
+            BuildableName = "MorseCodeKeyboard.app"
+            BlueprintName = "MorseCodeKeyboard"
+            ReferencedContainer = "container:MorseCodeKeyboard.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -87,10 +87,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "E8EAF2758B96825817E0B425"
-            BuildableName = "MorseTree.app"
-            BlueprintName = "MorseTree"
-            ReferencedContainer = "container:MorseTree.xcodeproj">
+            BlueprintIdentifier = "E420FC8081F74E5D4067F386"
+            BuildableName = "MorseCodeKeyboard.app"
+            BlueprintName = "MorseCodeKeyboard"
+            ReferencedContainer = "container:MorseCodeKeyboard.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

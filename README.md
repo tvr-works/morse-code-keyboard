@@ -15,10 +15,10 @@ The Morse key registers a dash at 200 ms and inserts a letter after 600 ms witho
 
 ## Build and try it
 
-Open `MorseTree.xcodeproj` in Xcode and run the **MorseTree** scheme on an iOS 17 or newer simulator or device. For a physical device, select a signing team for both targets. The containing app shows how to enable the keyboard.
+Open `MorseCodeKeyboard.xcodeproj` in Xcode and run the **MorseCodeKeyboard** scheme on an iOS 17 or newer simulator or device. For a physical device, select a signing team for both targets. The containing app shows how to enable the keyboard.
 
 To use the extension in other apps, go to **Settings → General → Keyboard → Keyboards → Add New Keyboard → Morse Code**. Open a note in Notes, tap where you want to type, then touch and hold the globe key and choose **Morse Code**.
 
 iOS uses its own keyboard for secure text fields and certain phone-number fields. Apps can also opt out of third-party keyboards.
 
-Use **Product → Test** in the MorseTree scheme to run the input and timing tests on an iOS simulator. The Xcode project is included. If you change the target configuration in `project.yml`, run `xcodegen generate` to update it.
+Use **Product → Test** in the MorseCodeKeyboard scheme to run the input and timing tests on an iOS simulator. The Xcode project is included. If you change the target configuration in `project.yml`, run `xcodegen generate` to update it.

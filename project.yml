@@ -1,4 +1,4 @@
-name: MorseTree
+name: MorseCodeKeyboard
 options:
   bundleIdPrefix: com.morsetree
   deploymentTarget:
@@ -10,14 +10,14 @@ settings:
     MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
 targets:
-  MorseTree:
+  MorseCodeKeyboard:
     type: application
     platform: iOS
     sources:
       - App
       - Shared/KeyboardPreferences.swift
     dependencies:
-      - target: MorseTreeKeyboard
+      - target: MorseCodeExtension
         embed: true
     settings:
       base:
@@ -25,11 +25,11 @@ targets:
         CODE_SIGN_ENTITLEMENTS: MorseCode.entitlements
         ASSETCATALOG_COMPILER_APPICON_NAME: MorseCode
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: Morse Code
+        INFOPLIST_KEY_CFBundleDisplayName: Morse Code Keyboard
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
-  MorseTreeKeyboard:
+  MorseCodeExtension:
     type: app-extension
     platform: iOS
     sources:
@@ -56,10 +56,10 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.morsetree.app.tests
         GENERATE_INFOPLIST_FILE: YES
 schemes:
-  MorseTree:
+  MorseCodeKeyboard:
     build:
       targets:
-        MorseTree: all
+        MorseCodeKeyboard: all
     run:
       config: Debug
     test:
