@@ -1,4 +1,4 @@
-# Morse Code
+# Morse Code Keyboard
 
 ## Subtitle
 
@@ -19,9 +19,9 @@ Three quick taps take you from E to I to S. Pause briefly to type the letter. Tr
 • Hold Space and drag to move the cursor.
 • On iPhone, enable optional haptics to feel when a hold becomes a dash.
 
-Typing works offline. Morse Code keeps no typing history. Full Access is optional and enables haptics.
+Typing works offline. Morse Code Keyboard keeps no typing history. Full Access is optional and enables haptics.
 
-After installing, add Morse Code in Settings under General → Keyboard → Keyboards → Add New Keyboard. Hold the globe key in a text field to switch keyboards.
+In Settings, go to General → Keyboard → Keyboards → Add New Keyboard and select Morse Code Keyboard. Hold the globe key in a text field and choose Morse Code.
 
 ## Keywords
 
@@ -39,7 +39,7 @@ https://github.com/tvr-works/morse-code-keyboard/blob/main/PRIVACY.md
 
 The app contains setup instructions, a haptics preference, and privacy information. The keyboard extension provides the typing interface. No account is required.
 
-1. In Settings, open General → Keyboard → Keyboards → Add New Keyboard and select Morse Code. Leave Full Access off to test offline typing.
+1. In Settings, open General → Keyboard → Keyboards → Add New Keyboard and select Morse Code Keyboard. Leave Full Access off to test offline typing.
 2. In Notes, create a note and hold the globe key to select Morse Code.
 3. Tap the wide Morse key three times quickly and pause for 0.6 seconds. The keyboard inserts a lowercase s. Hold for at least 0.2 seconds and release, then pause to insert t.
 4. Tap letters directly, or switch back using the globe key.

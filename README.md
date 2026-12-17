@@ -1,6 +1,6 @@
-# Morse Code
+# Morse Code Keyboard
 
-Morse Code is a custom iOS keyboard. The tree starts at the diamond between **T** and **E**. Each node shows the last symbol on its branch.
+Morse Code Keyboard is an iPhone and iPad app by [TVR Works](https://tvr.works). Its keyboard appears as **Morse Code** in the globe menu. The tree starts at the diamond between **T** and **E**. Each node shows the last symbol on its branch.
 
 - Tap any letter on the tree to type it.
 - Tap the Morse key for a dot or hold it for a dash. Release to add the symbol, then pause to insert the highlighted letter. For example, three quick taps trace E → I → S.
@@ -17,7 +17,7 @@ The Morse key registers a dash at 200 ms and inserts a letter after 600 ms witho
 
 Open `MorseCodeKeyboard.xcodeproj` in Xcode and run the **MorseCodeKeyboard** scheme on an iOS 17 or newer simulator or device. For a physical device, select a signing team for both targets. The containing app shows how to enable the keyboard.
 
-To use the extension in other apps, go to **Settings → General → Keyboard → Keyboards → Add New Keyboard → Morse Code**. Open a note in Notes, tap where you want to type, then touch and hold the globe key and choose **Morse Code**.
+To use the extension in other apps, go to **Settings → General → Keyboard → Keyboards → Add New Keyboard → Morse Code Keyboard**. Open a note in Notes, tap where you want to type, then touch and hold the globe key and choose **Morse Code**.
 
 iOS uses its own keyboard for secure text fields and certain phone-number fields. Apps can also opt out of third-party keyboards.
 

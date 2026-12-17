@@ -1,8 +1,8 @@
-# Morse Code privacy policy
+# Morse Code Keyboard privacy policy
 
 Effective December 13, 2026
 
-TVR Works does not collect, store on its servers, sell, or share personal data through the Morse Code app or keyboard. They contain no ads, analytics, or tracking tools.
+TVR Works does not collect, store on its servers, sell, or share personal data through the Morse Code Keyboard app or its Morse Code extension. They contain no ads, analytics, or tracking tools.
 
 ## What happens when you type
 
