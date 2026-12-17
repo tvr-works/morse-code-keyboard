@@ -10,11 +10,11 @@ Utilities
 
 ## Description
 
-Turn taps and holds into letters with a Morse code keyboard for iPhone and iPad. Follow the branching alphabet as you type, or tap a letter directly.
+Type in Morse code with one key. Tap for a dot, hold for a dash, and follow the highlighted path through the alphabet.
 
-Try three quick taps. Watch the path move from E to I to S. Pause briefly and the keyboard types S.
+Three quick taps take you from E to I to S. Pause briefly to type the letter. Try a tap followed by a hold to reach A.
 
-• Tap for a dot and hold for a dash.
+• Tap any letter directly when you want a shortcut.
 • Use Delete to undo a dot or dash before the letter appears.
 • Hold Space and drag to move the cursor.
 • On iPhone, enable optional haptics to feel when a hold becomes a dash.
